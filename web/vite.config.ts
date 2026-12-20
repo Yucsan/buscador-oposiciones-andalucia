@@ -2,7 +2,7 @@
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 
-// En GitHub Pages la web vive en /Clasificador_trabajos_V2_React/
+// En GitHub Pages la web vive en /buscador-oposiciones-andalucia/
 export default defineConfig({
   base: process.env.BASE_PATH ?? "/",
   plugins: [react()],

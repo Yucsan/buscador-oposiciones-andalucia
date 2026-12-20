@@ -1,6 +1,6 @@
 name: Desplegar web
 
-# Publica la web en GitHub Pages (https://yucsan.github.io/Clasificador_trabajos_V2_React/).
+# Publica la web en GitHub Pages (https://yucsan.github.io/buscador-oposiciones-andalucia/).
 # Los commits de datos que hace "Actualizar convocatorias" con GITHUB_TOKEN no lanzan otros
 # workflows por push, así que también se despliega cuando ese workflow termina.
 on:
@@ -39,7 +39,7 @@ jobs:
       - name: Build (TypeScript + Vite)
         run: npm run build
         env:
-          BASE_PATH: /Clasificador_trabajos_V2_React/
+          BASE_PATH: /${{ github.event.repository.name }}/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web/dist

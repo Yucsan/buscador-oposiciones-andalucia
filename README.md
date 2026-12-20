@@ -1,16 +1,40 @@
-# Convocatorias de empleo público en Andalucía (V2, React)
+# 🔎 El buscador: oposiciones en Andalucía, plaza por plaza
 
-[![CI](https://github.com/Yucsan/Clasificador_trabajos_V2_React/actions/workflows/ci.yml/badge.svg)](https://github.com/Yucsan/Clasificador_trabajos_V2_React/actions/workflows/ci.yml)
-[![Actualizar convocatorias](https://github.com/Yucsan/Clasificador_trabajos_V2_React/actions/workflows/actualizar.yml/badge.svg)](https://github.com/Yucsan/Clasificador_trabajos_V2_React/actions/workflows/actualizar.yml)
+<p align="center">
+  <a href="https://yucsan.github.io/buscador-oposiciones-andalucia/"><img src="docs/boton-web.svg" width="440" alt="Ver la web funcionando"></a><br>
+  <sub>Se actualiza sola de lunes a sábado. No hay que instalar nada.</sub>
+</p>
+
+[![CI](https://github.com/Yucsan/buscador-oposiciones-andalucia/actions/workflows/ci.yml/badge.svg)](https://github.com/Yucsan/buscador-oposiciones-andalucia/actions/workflows/ci.yml)
+[![Actualizar convocatorias](https://github.com/Yucsan/buscador-oposiciones-andalucia/actions/workflows/actualizar.yml/badge.svg)](https://github.com/Yucsan/buscador-oposiciones-andalucia/actions/workflows/actualizar.yml)
 
 **[Read this README in English](README.en.md)**
 
 Una web gratuita para buscar plazas de empleo público de ayuntamientos y entidades locales de Andalucía
 **plaza por plaza**, con filtros de provincia, municipio, tipo de plaza, turno libre y plazo abierto.
 
-Es la segunda versión de [clasificador-convocatorias](https://github.com/Yucsan/clasificador-convocatorias)
-(V1), donde se compararon modelos y prompts con métricas. La V2 aplica lo aprendido allí y lo convierte en
-un producto.
+🧪 El modelo y el método salen del experimento [comparativa-llm-oposiciones](https://github.com/Yucsan/comparativa-llm-oposiciones).
+
+## Por qué hicimos esta segunda parte
+
+**El problema:** las oposiciones se publican repartidas entre varios boletines (BOE, BOP, BOJA), en textos
+largos y sin un formato común, y revisarlos a mano cada día no es viable.
+
+El [experimento](https://github.com/Yucsan/comparativa-llm-oposiciones) demostró que una IA local podía leerlos, pero había que
+llamarla anuncio a anuncio y daba una sola etiqueta: nadie podía usarlo para buscar trabajo. Este proyecto lo
+convierte en algo útil: descarga los anuncios solo, separa **cada plaza** y lo enseña en una web. De momento
+cubre el BOE; BOP y BOJA quedan para más adelante.
+
+## Todo funciona dentro de GitHub
+
+No hay servidor, ni GPU, ni API de pago, ni un ordenador encendido en casa:
+
+| Pieza de GitHub | Qué hace aquí |
+|---|---|
+| **GitHub Actions**, proceso diario (`actualizar.yml`) | De lunes a sábado arranca una máquina, instala Ollama, clasifica los anuncios nuevos y guarda los datos con un commit |
+| **GitHub Actions**, publicación (`desplegar.yml`) | Reconstruye la web cada vez que cambian los datos o el código |
+| **GitHub Actions**, pruebas (`ci.yml`) | Lint, tests y build en cada push |
+| **GitHub Pages** | Sirve la web gratis |
 
 ## Cómo funciona
 
@@ -34,9 +58,9 @@ plazas) se saca con reglas: no fallan, no tardan y se prueban con tests. La IA s
 entender el texto: separar las plazas y clasificarlas. En las primeras pruebas la IA ponía casi siempre
 "1 plaza"; las reglas aciertan el número en las 114 plazas del conjunto de validación.
 
-## Novedades respecto a la V1
+## Qué mejora respecto al experimento
 
-| V1 | V2 |
+| Experimento | Buscador |
 |---|---|
 | Una etiqueta por anuncio; si había varias plazas, `varias` | **Una fila por plaza**: "Arquitecto + Peón" ya no esconde la plaza de peón |
 | API que clasifica bajo demanda (~10 s) | **Todo clasificado de antemano** cada día: la web filtra al instante |
@@ -74,7 +98,7 @@ cuando el anuncio habla de la "escala de Administración General".
 - **Reparar en el guardrail, sin relajarlo.** El 5 % de anuncios sin clasificar venía de que la IA copiaba
   "plaza de Policía Local" en vez de "Policía Local". Ahora se quita ese prefijo solo si así el nombre sí
   aparece en el texto: nunca se acepta un nombre inventado.
-- **Ejemplos en el prompt, con cuidado.** En la V1, añadir ejemplos inventados empeoró los resultados
+- **Ejemplos en el prompt, con cuidado.** En el experimento, añadir ejemplos inventados empeoró los resultados
   reales (el modelo generalizaba de más); por eso `p1` no lleva ejemplos.
 - **En producción, un anuncio lento no puede tumbar el proceso.** En la primera carga, un anuncio muy largo
   pasó del tiempo máximo en la CPU de GitHub. Ahora se guarda como "sin clasificar", se reintenta otro día
@@ -91,7 +115,7 @@ cuando el anuncio habla de la "escala de Administración General".
 | `data/web/` | datos que lee la web (los actualiza el proceso diario) |
 | `experimentos/experimentos.csv` | una fila por evaluación: fecha, commit, máquina, modelo, prompt y métricas |
 | `web/` | React + TypeScript + Vite; tests con Vitest y Testing Library |
-| `.github/workflows/` | `ci.yml` (lint, tests y build en cada push) y `actualizar.yml` (proceso diario) |
+| `.github/workflows/` | `ci.yml`, `actualizar.yml` y `desplegar.yml` (ver arriba) |
 
 ## Uso en local
 

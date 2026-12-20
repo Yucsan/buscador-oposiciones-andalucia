@@ -139,7 +139,7 @@ export default function App({ datosIniciales, hoy: hoyProp }: Props) {
         <p>
           Clasificación con {meta?.modelo.split("/").pop()?.split("-GGUF")[0] ?? "un modelo de lenguaje"} ejecutado
           en GitHub Actions ·{" "}
-          <a href="https://github.com/Yucsan/Clasificador_trabajos_V2_React">código en GitHub</a>
+          <a href="https://github.com/Yucsan/buscador-oposiciones-andalucia">código en GitHub</a>
         </p>
       </footer>
     </>
