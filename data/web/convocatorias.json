@@ -1,5 +1,77 @@
 [
  {
+  "id": "BOE-A-2026-26725",
+  "fecha": "2026-12-21",
+  "titulo": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de La Carolina (Jaén), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de La Carolina",
+  "municipio": "La Carolina",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26725",
+  "plazo_dias": 20,
+  "plazo_tipo": "naturales",
+  "fin_plazo_estimado": "2027-01-11",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Oficial Primera Electricista",
+    "categoria": "oficios_mantenimiento",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-26717",
+  "fecha": "2026-12-21",
+  "titulo": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de La Carolina (Jaén), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de La Carolina",
+  "municipio": "La Carolina",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26717",
+  "plazo_dias": 20,
+  "plazo_tipo": "naturales",
+  "fin_plazo_estimado": "2027-01-11",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-26710",
+  "fecha": "2026-12-21",
+  "titulo": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Colmenar (Málaga), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Colmenar",
+  "municipio": "Colmenar",
+  "provincia": "Málaga",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26710",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-21",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Oficial/a Policía Local",
+    "categoria": "policia_bomberos",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-26616",
   "fecha": "2026-12-19",
   "titulo": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de San Juan del Puerto (Huelva), referente a la convocatoria para proveer una plaza.",
