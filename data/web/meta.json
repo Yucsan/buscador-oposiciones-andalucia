@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-21T13:29:04+00:00",
+ "actualizado": "2026-12-22T12:57:16+00:00",
  "modelo": "hf.co/Qwen/Qwen2.5-3B-Instruct-GGUF:Q4_K_M",
  "prompt": "p1",
- "anuncios": 85,
- "plazas": 96,
+ "anuncios": 88,
+ "plazas": 100,
  "sin_clasificar": 2,
  "desde": "2026-11-23",
- "segundos_clasificando": 35
+ "segundos_clasificando": 32
 }
