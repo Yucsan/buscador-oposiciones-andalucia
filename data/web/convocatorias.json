@@ -1,5 +1,29 @@
 [
  {
+  "id": "BOE-A-2026-26965",
+  "fecha": "2026-12-23",
+  "titulo": "Resolución de 17 de diciembre de 2026, del Ayuntamiento de Serón (Almería), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Serón",
+  "municipio": "Serón",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26965",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-25",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Auxiliar Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-26847",
   "fecha": "2026-12-22",
   "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Gines (Sevilla), que deja sin efecto la de 10 de diciembre de 2026, referente a la convocatoria para proveer una plaza.",
