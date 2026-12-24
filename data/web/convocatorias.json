@@ -1,5 +1,101 @@
 [
  {
+  "id": "BOE-A-2026-27073",
+  "fecha": "2026-12-24",
+  "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Pozo Alcón (Jaén), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Pozo Alcón",
+  "municipio": "Pozo Alcón",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27073",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-26",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Monitores/as de Escuela Infantil",
+    "categoria": "social_educacion",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 2
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-27072",
+  "fecha": "2026-12-24",
+  "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Baeza (Jaén), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Baeza",
+  "municipio": "Baeza",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27072",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-26",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de Administrativo/a de prevención de riesgos laborales",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-27070",
+  "fecha": "2026-12-24",
+  "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Pozo Alcón (Jaén), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Pozo Alcón",
+  "municipio": "Pozo Alcón",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27070",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-26",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Oficial de Policía Local",
+    "categoria": "policia_bomberos",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-27062",
+  "fecha": "2026-12-24",
+  "titulo": "Resolución de 17 de diciembre de 2026, del Ayuntamiento de Adra (Almería), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Adra",
+  "municipio": "Adra",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27062",
+  "plazo_dias": 20,
+  "plazo_tipo": "naturales",
+  "fin_plazo_estimado": "2027-01-13",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Conductor/a",
+    "categoria": "policia_bomberos",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-26965",
   "fecha": "2026-12-23",
   "titulo": "Resolución de 17 de diciembre de 2026, del Ayuntamiento de Serón (Almería), referente a la convocatoria para proveer una plaza.",
