@@ -1,5 +1,205 @@
 [
  {
+  "id": "BOE-A-2026-27182",
+  "fecha": "2026-12-25",
+  "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Deifontes (Granada), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Deifontes",
+  "municipio": "Deifontes",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27182",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-26",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Operario/a de servicios múltiples",
+    "categoria": "oficios_mantenimiento",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-27177",
+  "fecha": "2026-12-25",
+  "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de San Juan de Aznalfarache (Sevilla), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de San Juan de Aznalfarache",
+  "municipio": "San Juan de Aznalfarache",
+  "provincia": "Sevilla",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27177",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-26",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 6
+   },
+   {
+    "nombre": "Técnico/a Medio Recursos Humanos",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "Peón/a Obras/Mantenimiento",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "concurso_oposicion",
+    "acceso": "movilidad",
+    "personal": "laboral",
+    "numero": 3
+   },
+   {
+    "nombre": "Oficial de Fontanería",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "concurso_oposicion",
+    "acceso": "movilidad",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-27173",
+  "fecha": "2026-12-25",
+  "titulo": "Resolución de 19 de diciembre de 2026, de la Mancomunidad de Islantilla (Huelva), de corrección de errores de la de 4 de diciembre de 2026, referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Mancomunidad de Islantilla",
+  "municipio": null,
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27173",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-26",
+  "clasificado": true,
+  "tipo_anuncio": "modificacion",
+  "plazas": [
+   {
+    "nombre": "Auxiliares Administrativos/as",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 4
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-27170",
+  "fecha": "2026-12-25",
+  "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Torrox (Málaga), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Torrox",
+  "municipio": "Torrox",
+  "provincia": "Málaga",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27170",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-26",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Conserje",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 4
+   },
+   {
+    "nombre": "Conserje",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "Conserje",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "Conserje",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "Conserje",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-27166",
+  "fecha": "2026-12-25",
+  "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Villacarrillo (Jaén), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Villacarrillo",
+  "municipio": "Villacarrillo",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27166",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-26",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Operario/a Servicios Varios",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-27165",
+  "fecha": "2026-12-25",
+  "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Villacarrillo (Jaén), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Villacarrillo",
+  "municipio": "Villacarrillo",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27165",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-26",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Jardinero/a",
+    "categoria": "social_educacion",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 2
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-27073",
   "fecha": "2026-12-24",
   "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Pozo Alcón (Jaén), referente a la convocatoria para proveer varias plazas.",
