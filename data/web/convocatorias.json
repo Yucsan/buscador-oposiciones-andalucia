@@ -1,5 +1,29 @@
 [
  {
+  "id": "BOE-A-2026-27252",
+  "fecha": "2026-12-26",
+  "titulo": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Mengíbar (Jaén), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Mengíbar",
+  "municipio": "Mengíbar",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27252",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-26",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de Técnico/a de Sistemas de Información",
+    "categoria": "informatica",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-27182",
   "fecha": "2026-12-25",
   "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Deifontes (Granada), referente a la convocatoria para proveer una plaza.",
