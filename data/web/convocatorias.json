@@ -1,5 +1,53 @@
 [
  {
+  "id": "BOE-A-2026-27378",
+  "fecha": "2026-12-28",
+  "titulo": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Cuevas del Campo (Granada), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Cuevas del Campo",
+  "municipio": "Cuevas del Campo",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27378",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-27",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de Tecnico/a de Medio ambiente",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-27374",
+  "fecha": "2026-12-28",
+  "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Gibraleón (Huelva), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Gibraleón",
+  "municipio": "Gibraleón",
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27374",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-27",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Arquitecto/a",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-27252",
   "fecha": "2026-12-26",
   "titulo": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Mengíbar (Jaén), referente a la convocatoria para proveer una plaza.",
