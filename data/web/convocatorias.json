@@ -1,5 +1,44 @@
 [
  {
+  "id": "BOE-A-2026-27582",
+  "fecha": "2026-12-30",
+  "titulo": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Algar (Cádiz), que deja sin efecto la de 22 de julio de 2026, referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Algar",
+  "municipio": "Algar",
+  "provincia": "Cádiz",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27582",
+  "plazo_dias": null,
+  "plazo_tipo": null,
+  "fin_plazo_estimado": null,
+  "clasificado": true,
+  "tipo_anuncio": "modificacion",
+  "plazas": []
+ },
+ {
+  "id": "BOE-A-2026-27576",
+  "fecha": "2026-12-30",
+  "titulo": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Atarfe (Granada), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Atarfe",
+  "municipio": "Atarfe",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27576",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-29",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 6
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-27378",
   "fecha": "2026-12-28",
   "titulo": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Cuevas del Campo (Granada), referente a la convocatoria para proveer una plaza.",
