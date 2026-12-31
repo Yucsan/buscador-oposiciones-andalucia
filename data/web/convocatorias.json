@@ -1,5 +1,53 @@
 [
  {
+  "id": "BOE-A-2026-27647",
+  "fecha": "2026-12-31",
+  "titulo": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Cardeña (Córdoba), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Cardeña",
+  "municipio": "Cardeña",
+  "provincia": "Córdoba",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27647",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-02-01",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Auxilar Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 2
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-27645",
+  "fecha": "2026-12-31",
+  "titulo": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Cabra (Córdoba), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Cabra",
+  "municipio": "Cabra",
+  "provincia": "Córdoba",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27645",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-02-01",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a Auxiliar de Informática",
+    "categoria": "informatica",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-27582",
   "fecha": "2026-12-30",
   "titulo": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Algar (Cádiz), que deja sin efecto la de 22 de julio de 2026, referente a la convocatoria para proveer una plaza.",
